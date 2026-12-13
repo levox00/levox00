@@ -1,4 +1,4 @@
-Just trying to make my life easier as a new after effects user :)
+Just trying to make my life easier :)
 
 # Levox's stats
 
